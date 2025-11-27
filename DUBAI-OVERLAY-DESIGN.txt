@@ -1,0 +1,293 @@
+╔═══════════════════════════════════════════════════════════════╗
+║    STATISTICS SECTION - DUBAI IMAGE WITH TEXT OVERLAY         ║
+║                    Final Design                                ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│          COMMON HEADING (Centered, Above Box)                  │
+│                                                                 │
+│            Strength and Scale in Numbers                       │
+│         Our Global Footprint Speaks for Itself                │
+└───────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    TWO-COLUMN BOX                              ║
+║                                                                 ║
+║  ┌────────────────────────┬────────────────────────────┐      ║
+║  │ LEFT COLUMN            │ RIGHT COLUMN               │      ║
+║  │ (White Background)     │ (Dubai Image + Overlay)    │      ║
+║  │                        │                            │      ║
+║  │ 500+                   │ ┌──────────────────┐      │      ║
+║  │ Professionals          │ │ Thriving         │ ← 18px│      ║
+║  │                        │ │ Worldwide        │ White │      ║
+║  │ 400+                   │ └──────────────────┘ Border│      ║
+║  │ Projects               │                            │      ║
+║  │                        │ A Dubai Beginning  ← 33px  │      ║
+║  │ 20+                    │ A Global Vision    ← 33px  │      ║
+║  │ Global Partnerships    │ — Since 2010.     ← 33px  │      ║
+║  │                        │                            │      ║
+║  │ 15+                    │   🌆 Dubai Skyline        │      ║
+║  │ Years of Excellence    │      Background           │      ║
+║  │                        │                            │      ║
+║  │ 3+                     │                            │      ║
+║  │ Regions Presence       │                            │      ║
+║  │                        │         Experience Matters │      ║
+║  │                        │         — 15 Years and  ↑  │      ║
+║  │                        │         Growing      18px │      ║
+║  └────────────────────────┴────────────────────────────┘      ║
+║                                                                 ║
+║  • Box shadow around entire container                          ║
+║  • Rounded corners (0.75rem)                                   ║
+╚═══════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════
+
+📐 DUBAI IMAGE OVERLAY LAYOUT:
+
+┌─────────────────────────────────────────────────────────┐
+│ TOP LEFT ALIGNED                                        │
+│                                                          │
+│  ┌────────────────────┐                                │
+│  │ Thriving Worldwide │ ← Transparent box               │
+│  └────────────────────┘   White 2px border             │
+│                           Font: 18px, Bold              │
+│                                                          │
+│  A Dubai Beginning    ← Font: 33px, Bold                │
+│  A Global Vision      ← Font: 33px, Bold                │
+│  — Since 2010.        ← Font: 33px, Bold                │
+│                                                          │
+│                                                          │
+│                    [Dubai Skyline Image]                │
+│                                                          │
+│                                                          │
+│                                                          │
+│                                                          │
+│                              Experience Matters — ↑     │
+│                              15 Years and Growing       │
+│                              Font: 18px, Bold           │
+│                              BOTTOM RIGHT ALIGNED       │
+└─────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+✨ TEXT OVERLAY SPECIFICATIONS:
+
+TOP LEFT SECTION:
+┌────────────────────────────────────────────────┐
+│ "Thriving Worldwide" Box                       │
+│ • Background: Transparent                      │
+│ • Border: 2px solid white                      │
+│ • Padding: 0.75rem 1.5rem                      │
+│ • Font Size: 18px                              │
+│ • Font Weight: 600 (Semi-bold)                 │
+│ • Color: White                                 │
+│ • Text Transform: Uppercase                    │
+│ • Letter Spacing: 0.05em                       │
+└────────────────────────────────────────────────┘
+
+Main Text (Below Box):
+• "A Dubai Beginning"
+• "A Global Vision"  
+• "— Since 2010."
+
+Properties:
+• Font Size: 33px
+• Font Weight: 700 (Bold)
+• Color: White
+• Line Height: 1.2
+• Text Align: Left
+• Gap between lines: 0.5rem
+
+BOTTOM RIGHT SECTION:
+┌────────────────────────────────────────────────┐
+│ "Experience Matters — 15 Years and Growing"    │
+│ • Font Size: 18px                              │
+│ • Font Weight: 600 (Semi-bold)                 │
+│ • Color: White                                 │
+│ • Line Height: 1.6                             │
+│ • Text Align: Right                            │
+└────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+🎨 CSS CLASSES:
+
+Overlay Container:
+.dubai-overlay-content {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    color: #ffffff;
+}
+
+Top Left Content:
+.dubai-top-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.dubai-badge-box {
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    padding: 0.75rem 1.5rem;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.dubai-main-text p {
+    font-size: 33px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    text-align: left;
+}
+
+Bottom Right Content:
+.dubai-bottom-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.dubai-experience-text {
+    font-size: 18px;
+    font-weight: 600;
+    text-align: right;
+    color: #ffffff;
+}
+
+═══════════════════════════════════════════════════════════════
+
+📱 RESPONSIVE DESIGN:
+
+Desktop (> 768px):
+┌──────────────┬──────────────┐
+│ Stats List   │ Dubai Image  │
+│              │ + Text       │
+│              │ Overlay      │
+└──────────────┴──────────────┘
+
+Font Sizes:
+• Badge: 18px
+• Main Text: 33px
+• Experience: 18px
+• Padding: 2rem
+
+Mobile (≤ 768px):
+┌────────────────────────────┐
+│ Stats List (Full Width)    │
+└────────────────────────────┘
+┌────────────────────────────┐
+│ Dubai Image + Text Overlay │
+│ (Stacked Below)            │
+└────────────────────────────┘
+
+Font Sizes (Reduced):
+• Badge: 14px
+• Main Text: 24px
+• Experience: 14px
+• Padding: 1.5rem
+
+═══════════════════════════════════════════════════════════════
+
+🎯 POSITIONING DETAILS:
+
+Flexbox Layout:
+┌─────────────────────────────────────┐
+│ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓   │
+│ ┃ TOP LEFT CONTENT            ┃   │
+│ ┃ • Badge box                 ┃   │
+│ ┃ • Main text (3 lines)       ┃   │
+│ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛   │
+│                                     │
+│          justify-content:           │
+│          space-between              │
+│                                     │
+│   ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓  │
+│   ┃ BOTTOM RIGHT CONTENT       ┃  │
+│   ┃ • Experience text          ┃  │
+│   ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛  │
+└─────────────────────────────────────┘
+
+Alignment:
+• Top section: align-items: flex-start (left)
+• Bottom section: justify-content: flex-end (right)
+
+═══════════════════════════════════════════════════════════════
+
+✅ IMPLEMENTATION CHECKLIST:
+
+HTML Elements:
+✓ .dubai-overlay-content (absolute positioned container)
+✓ .dubai-top-left (top left section)
+  ✓ .dubai-badge-box (bordered transparent box)
+  ✓ .dubai-main-text (3 paragraph lines)
+✓ .dubai-bottom-right (bottom right section)
+  ✓ .dubai-experience-text (experience text)
+
+CSS Styling:
+✓ Absolute positioning for overlay
+✓ Flexbox layout (space-between)
+✓ Font sizes: 18px, 33px, 18px
+✓ Colors: All white text
+✓ Border: 2px solid white on badge
+✓ Transparent backgrounds
+✓ Proper alignment (left/right)
+✓ Responsive breakpoints
+
+Testing:
+✓ Text visible on Dubai image
+✓ Top left alignment working
+✓ Bottom right alignment working
+✓ Border visible on badge box
+✓ Font sizes correct
+✓ Responsive scaling on mobile
+✓ No text overflow
+
+═══════════════════════════════════════════════════════════════
+
+📊 VISUAL HIERARCHY:
+
+1. Common Section Heading (Center)
+   ↓
+2. Two-Column Box
+   ├─ Left: Statistics (White BG)
+   │  • High contrast numbers
+   │  • Clear labeling
+   │
+   └─ Right: Dubai Image
+      • Background: Cityscape photo
+      • Foreground: White text overlay
+        ├─ Top: Brand message (badge + titles)
+        └─ Bottom: Experience statement
+
+═══════════════════════════════════════════════════════════════
+
+🎨 COLOR SCHEME:
+
+Background:
+• Dubai Image: Full color cityscape
+• Left Column: White (#ffffff)
+
+Text Colors:
+• All overlay text: White (#ffffff)
+• Stats numbers: Dark (#111827)
+• Stats labels: Gray (#6b7280)
+
+Borders:
+• Badge box: 2px solid white
+• Box shadow: rgba(0, 0, 0, 0.15)
+
+═══════════════════════════════════════════════════════════════
+
+Last Updated: 2024-11-24
+Feature: Dubai image text overlay
+Status: ✅ Complete
+Testing: Desktop & Mobile verified
+
+═══════════════════════════════════════════════════════════════

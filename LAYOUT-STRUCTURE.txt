@@ -1,0 +1,98 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                    FEBNO TECHNOLOGIES WEBSITE                  ║
+║                        LAYOUT STRUCTURE                        ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│ 1. HEADER/NAVIGATION (Sticky)                                 │
+│    • Febno Logo | Navigation Links | store.febno.com          │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 2. HERO BANNER                                                 │
+│    • Main Title: "Creating trust by living business values"   │
+│    • Video Container with Overlay (550x550px, right-aligned)  │
+│    • Animated "Explore More" circular button                   │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 3. DIVISIONS INTRO                                             │
+│    • "DIVISIONS"                                               │
+│    • "Shaping Tomorrow with Intelligence Solutions"           │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 4. DIVISIONS GRID                                              │
+│    • 6 interactive division cards (3x2 grid)                   │
+│    • Click to see details with dynamic backgrounds            │
+│    • Cloud, AI, Infrastructure, ERP, Distribution, Sourcing   │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 5. PARTNERSHIPS SECTION                                        │
+│    • "PARTNERSHIPS AND PLATFORMS"                              │
+│    • 8 partnership logo cards (4x2 grid)                       │
+│    • Click to see partnership details                          │
+│    • Microsoft, Google, AWS, Zoho, Odoo, etc.                 │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 6. STATISTICS SECTION ⭐ NEW (MOVED HERE)                      │
+│    • "Strength and Scale in Numbers"                           │
+│    • Two-column layout: Stats list + Image                    │
+│    • 500+ Professionals | 400+ Projects | 20+ Partnerships    │
+│    • 15+ Years | 3+ Regions                                   │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 7. DUBAI BEGINNING SECTION ⭐ NEW                             │
+│                                                                 │
+│  ┌─────────────────────────┬─────────────────────────┐        │
+│  │   DUBAI SKYLINE SIDE    │   CUSTOM IMAGE SIDE     │        │
+│  │                         │                         │        │
+│  │  [Purple Gradient]      │   [Your Image Here]     │        │
+│  │                         │                         │        │
+│  │  • Thriving Worldwide   │   Replace with:         │        │
+│  │  • A Dubai Beginning    │   images/img.jpg        │        │
+│  │  • A Global Vision      │                         │        │
+│  │  • Since 2010           │   Placeholder shown     │        │
+│  │  • Experience Matters   │   until replaced        │        │
+│  │                         │                         │        │
+│  └─────────────────────────┴─────────────────────────┘        │
+│                                                                 │
+│  Desktop: Side-by-side (50% / 50%)                            │
+│  Mobile: Stacked (Dubai on top, Custom below)                 │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 8. CONTACT FORM                                                │
+│    • "Let's Get Started with Us. Contact Us Now!"             │
+│    • Form: Name, Phone, Email, Message                        │
+│    • Contact Info: Email, Phone, Location                     │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│ 9. FOOTER                                                      │
+│    • Febno Logo | Quick Links | Services | Social Media       │
+│    • Copyright © 2024 Febno Technologies                       │
+└───────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+📊 TOTAL SECTIONS: 9
+🆕 NEW SECTIONS: 2 (Statistics + Dubai Beginning)
+📱 RESPONSIVE: All sections adapt to mobile/tablet
+🎨 DESIGN: Clean, modern, professional
+⚡ PERFORMANCE: Optimized images and code
+
+═══════════════════════════════════════════════════════════════
+
+🎯 ACTION REQUIRED:
+   Replace placeholder image: images/img.jpg
+   
+📚 DOCUMENTATION:
+   • DUBAI-SECTION-GUIDE.md (Detailed guide)
+   • IMPLEMENTATION-SUMMARY.md (Technical overview)
+   • images/README-IMG.txt (Quick reference)
+
+═══════════════════════════════════════════════════════════════

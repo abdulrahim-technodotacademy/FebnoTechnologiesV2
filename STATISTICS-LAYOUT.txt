@@ -1,0 +1,124 @@
+╔═══════════════════════════════════════════════════════════════╗
+║            STATISTICS SECTION - TWO COLUMN LAYOUT              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│                     COMMON HEADER (CENTERED)                   │
+│                                                                 │
+│            Strength and Scale in Numbers                       │
+│         Our Global Footprint Speaks for Itself                │
+└───────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────┬────────────────────────────────┐
+│       LEFT COLUMN (50%)      │      RIGHT COLUMN (50%)        │
+│      STATISTICS LIST         │           IMAGE                │
+│                              │                                │
+│  500+                        │                                │
+│  Professionals               │                                │
+│                              │      [PROFESSIONAL]            │
+│  400+                        │      [TEAMWORK IMAGE]          │
+│  Projects                    │                                │
+│                              │      Replace with:             │
+│  20+                         │      images/stats-image.jpg    │
+│  Global Partnerships         │                                │
+│                              │      Current: Team             │
+│  15+                         │      collaboration photo       │
+│  Years of Excellence         │                                │
+│                              │                                │
+│  3+                          │                                │
+│  Regions Presence            │                                │
+│                              │                                │
+└──────────────────────────────┴────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+DESKTOP LAYOUT (> 768px):
+┌──────────────────────────────┬────────────────────────────────┐
+│     Stats (50%)              │       Image (50%)              │
+│     Side by side             │       Equal width              │
+└──────────────────────────────┴────────────────────────────────┘
+
+MOBILE LAYOUT (≤ 768px):
+┌─────────────────────────────────────────────────────────────┐
+│                     Stats List (Full Width)                  │
+│                     Stacked vertically                       │
+└─────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│                     Image (Full Width)                       │
+│                     Below stats                              │
+└─────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+
+📊 STATISTICS DISPLAYED:
+
+   1.  500+  Professionals
+   2.  400+  Projects  
+   3.  20+   Global Partnerships
+   4.  15+   Years of Excellence
+   5.  3+    Regions Presence
+
+═══════════════════════════════════════════════════════════════
+
+🎨 DESIGN SPECIFICATIONS:
+
+Typography:
+  • Numbers: 3rem, Bold (700), Dark (#111827)
+  • Labels: 1rem, Regular (400), Gray (#6b7280)
+  • Title: 2.5rem, Bold (700)
+  • Subtitle: 1.125rem, Regular (400)
+
+Spacing:
+  • Gap between stats: 2.5rem
+  • Gap between columns: 3rem
+  • Section padding: 1rem 1.5rem 4rem
+
+Layout:
+  • Max width: 82rem (1312px)
+  • Grid: 1fr 1fr (equal columns)
+  • Image min-height: 400px (desktop), 300px (mobile)
+
+Colors:
+  • Background: Transparent/White
+  • Text Dark: #111827
+  • Text Gray: #6b7280
+  • Image border: 0.75rem radius with shadow
+
+═══════════════════════════════════════════════════════════════
+
+📸 IMAGE PLACEHOLDER:
+
+Current File: images/stats-image.jpg (57KB)
+Type: Professional teamwork photo
+Fallback: images/stats-placeholder.svg
+
+To Replace:
+  1. Place your image at: images/stats-image.jpg
+  2. Recommended size: 800×600px or larger
+  3. Format: JPG (for photos)
+  4. File size: Under 300KB
+
+═══════════════════════════════════════════════════════════════
+
+✨ KEY FEATURES:
+
+✅ Clean two-column layout
+✅ Large, bold numbers for impact
+✅ Professional image on right
+✅ Fully responsive (desktop/mobile)
+✅ Easy to customize
+✅ Matches sample.jpg reference
+✅ Minimal, modern design
+✅ Fast loading
+
+═══════════════════════════════════════════════════════════════
+
+📂 FILES:
+
+HTML: index.html (lines 100-143)
+CSS: css/style.css (lines 489-577)
+Image: images/stats-image.jpg
+Placeholder: images/stats-placeholder.svg
+Documentation: STATISTICS-SECTION.md
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,12 @@
+Remaining pages to update with multi-level divisions menu:
+1. contact.html - Line 46
+2. company.html - Need to check
+3. clients.html - Need to check  
+4. insights.html - Need to check
+5. index.html - Need to check
+
+All need the same replacement as done in:
+- divisions.html ✅
+- careers.html ✅
+- projects.html ✅
+- case-studies.html ✅
