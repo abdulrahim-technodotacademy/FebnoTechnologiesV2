@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150">
+  <!-- Curved lines at top -->
+  <g fill="none" stroke="#1B4F72" stroke-width="4" stroke-linecap="round">
+    <path d="M 60 20 Q 70 15, 80 20 Q 90 25, 100 20"/>
+    <path d="M 60 30 Q 70 25, 80 30 Q 90 35, 100 30 Q 110 25, 120 30"/>
+    <path d="M 60 40 Q 70 35, 80 40 Q 90 45, 100 40 Q 110 35, 120 40 Q 130 45, 140 40"/>
+    <path d="M 60 50 Q 70 45, 80 50 Q 90 55, 100 50 Q 110 45, 120 50 Q 130 55, 140 50 Q 150 45, 160 50"/>
+  </g>
+  
+  <!-- "febno" text in blue -->
+  <text x="20" y="110" font-family="Arial, sans-serif" font-size="50" font-weight="bold" fill="#2BA1EB">febno</text>
+  
+  <!-- "TECHNOLOGIES" text in black -->
+  <text x="20" y="135" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#000000" letter-spacing="2">TECHNOLOGIES</text>
+</svg>

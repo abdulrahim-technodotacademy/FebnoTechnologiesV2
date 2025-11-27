@@ -1,0 +1,16 @@
+This folder contains website images.
+
+Images will be organized as:
+- logo.png
+- hero-video.mp4 (or hero-image.jpg)
+- arrow.svg
+- explore-more.svg
+- search-icon.svg
+- menu-icon.svg
+- service-icons/ (folder for service icons)
+- division-icons/ (folder for division icons)
+- partnership-logos/ (folder for partnership logos)
+- contact-icons/ (folder for contact icons)
+- social-icons/ (folder for social media icons)
+
+You can replace these with actual images from the original website or your own images.

@@ -1,0 +1,10 @@
+<svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="circlePath" d="M 70, 70 m -50, 0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0"/>
+  </defs>
+  <text fill="white" font-size="10" font-family="Poppins, Arial, sans-serif" font-weight="600" letter-spacing="4">
+    <textPath href="#circlePath" startOffset="0%">
+      EXPLORE MORE • EXPLORE MORE • EXPLORE MORE • 
+    </textPath>
+  </text>
+</svg>
